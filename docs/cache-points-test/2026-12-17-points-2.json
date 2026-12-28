@@ -1,0 +1,34 @@
+{
+  "points": 2,
+  "cwd": "/path/to/fx-microclaude/tmp/cache-points-9xacqp0d",
+  "sessions": [
+    {
+      "calls": 1,
+      "first": {
+        "input": 0,
+        "read": 0,
+        "write": 0,
+        "write_1h": 0,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 0,
+        "read": 0,
+        "write": 0,
+        "write_1h": 0,
+        "write_5m": 0
+      },
+      "reply": "API Error: 400 A maximum of 4 blocks with cache_control may be provided. Found 5.",
+      "error": "API Error: 400 A maximum of 4 blocks with cache_control may be provided. Found 5.",
+      "refused": true,
+      "name": "A designer",
+      "group1_chars": 54485,
+      "group2_chars": 42884
+    }
+  ],
+  "long": [],
+  "failures": [
+    "A designer: API Error: 400 A maximum of 4 blocks with cache_control may be provided. Found 5. (cache_control refused)"
+  ],
+  "pass": false
+}

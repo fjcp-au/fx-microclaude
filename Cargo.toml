@@ -1,0 +1,39 @@
+[workspace]
+resolver = "2"
+
+members = [
+    "crates/microclaude",
+]
+
+
+[workspace.package]
+rust-version = "1.89"
+edition      = "2021"
+version      = "1.114.1"
+license      = "MIT"
+repository   = "https://github.com/fjcp-au/fx-microclaude"
+
+
+[workspace.dependencies]
+# the shared leaf lives in fx-microprotocol, pinned to a tag of the checkout in fx-agents/
+microprotocol      = { git = "file:///Users/felix/Development/fx-agents/fx-microprotocol", tag = "v8.59.2" }
+microprotocol-util = { git = "file:///Users/felix/Development/fx-agents/fx-microprotocol", tag = "v8.59.2" }
+microprotocol-log  = { git = "file:///Users/felix/Development/fx-agents/fx-microprotocol", tag = "v8.59.2" }
+tracing            = "0.1"
+
+serde_json    = { version = "1", features = ["preserve_order"] }
+tempfile      = "3"
+uuid          = { version = "1", features = ["v4"] }
+
+
+# less debug info keeps the cargo cache small (the test profile inherits dev); backtraces keep file and line
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
+
+
+[profile.release]
+lto   = "thin"
+strip = true

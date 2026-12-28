@@ -1,0 +1,12 @@
+[build]
+rustflags = ["-D", "warnings"]
+# tmp/ holds the build output and the xcrun cache; the build creates it
+target-dir = "tmp/target"
+
+[env]
+# rustc (finding the macOS SDK) and the /usr/bin/cc shim (linking) both look
+# their tools up through xcrun, which caches the lookups in the per-user temp
+# dir under /var/folders/ (ignoring TMPDIR); the sandbox denies that, so each
+# link printed "couldn't create cache file" and ran xcodebuild uncached; the
+# cache goes in tmp/ instead (a value set in the environment still wins)
+xcrun_db = { value = "tmp/xcrun_db", relative = true }

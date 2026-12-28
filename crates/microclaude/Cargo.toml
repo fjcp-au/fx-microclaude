@@ -1,0 +1,22 @@
+[package]
+name        = "microclaude"
+description = "fx-microclaude: the microclaude core --- drives the Claude Code CLI behind the core protocol"
+version.workspace      = true
+edition.workspace      = true
+rust-version.workspace = true
+license.workspace      = true
+
+[[bin]]
+name = "fx-microclaude"
+path = "src/main.rs"
+
+[dependencies]
+microprotocol = { workspace = true }
+microprotocol-util = { workspace = true }
+microprotocol-log  = { workspace = true }
+tracing       = { workspace = true }
+serde_json    = { workspace = true }
+uuid          = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }

@@ -1,0 +1,476 @@
+{
+  "points": 1,
+  "cwd": "/path/to/fx-microclaude/tmp/cache-points-upn4qft0",
+  "sessions": [
+    {
+      "calls": 1,
+      "first": {
+        "input": 2,
+        "read": 0,
+        "write": 37726,
+        "write_1h": 37726,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 2,
+        "read": 0,
+        "write": 37726,
+        "write_1h": 37726,
+        "write_5m": 0
+      },
+      "reply": "I can't start design item 135950 because no tools are available in this session, so I can't read the analysis, move the ",
+      "name": "A designer",
+      "group1_chars": 54485,
+      "group2_chars": 42884
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 2,
+        "read": 20171,
+        "write": 17666,
+        "write_1h": 17666,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 2,
+        "read": 20171,
+        "write": 17666,
+        "write_1h": 17666,
+        "write_5m": 0
+      },
+      "reply": "I can't start design item 223842: this session has no tools, so I can't read the skill, check its stage tag or move it.",
+      "name": "B designer",
+      "group1_chars": 54485,
+      "group2_chars": 43189
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 2,
+        "read": 20171,
+        "write": 22198,
+        "write_1h": 22198,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 2,
+        "read": 20171,
+        "write": 22198,
+        "write_1h": 22198,
+        "write_5m": 0
+      },
+      "reply": "I can't start this review because no tools (file reading, shell, `stage-move` or mail) are available to me in this agent",
+      "name": "C reviewer",
+      "group1_chars": 54485,
+      "group2_chars": 54290
+    }
+  ],
+  "long": [
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 42369,
+        "write": 132,
+        "write_1h": 132,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 42369,
+        "write": 132,
+        "write_1h": 132,
+        "write_5m": 0
+      },
+      "reply": "1",
+      "turn": 1,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 42501,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 42501,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "2",
+      "turn": 2,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 42528,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 42528,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "3",
+      "turn": 3,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 42555,
+        "write": 34,
+        "write_1h": 34,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 42555,
+        "write": 34,
+        "write_1h": 34,
+        "write_5m": 0
+      },
+      "reply": "Unavailable: no ToolSearch tool is attached to this agent.",
+      "turn": 4,
+      "kind": "tool"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 42589,
+        "write": 69,
+        "write_1h": 69,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 42589,
+        "write": 69,
+        "write_1h": 69,
+        "write_5m": 0
+      },
+      "reply": "5",
+      "turn": 5,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 42658,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 42658,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "6",
+      "turn": 6,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 42685,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 42685,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "7",
+      "turn": 7,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 42712,
+        "write": 34,
+        "write_1h": 34,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 42712,
+        "write": 34,
+        "write_1h": 34,
+        "write_5m": 0
+      },
+      "reply": "Unavailable.",
+      "turn": 8,
+      "kind": "tool"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 42746,
+        "write": 32,
+        "write_1h": 32,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 42746,
+        "write": 32,
+        "write_1h": 32,
+        "write_5m": 0
+      },
+      "reply": "9",
+      "turn": 9,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 42778,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 42778,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "10",
+      "turn": 10,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 42805,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 42805,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "11",
+      "turn": 11,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 42832,
+        "write": 34,
+        "write_1h": 34,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 42832,
+        "write": 34,
+        "write_1h": 34,
+        "write_5m": 0
+      },
+      "reply": "Unavailable.",
+      "turn": 12,
+      "kind": "tool"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 42866,
+        "write": 32,
+        "write_1h": 32,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 42866,
+        "write": 32,
+        "write_1h": 32,
+        "write_5m": 0
+      },
+      "reply": "13",
+      "turn": 13,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 42898,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 42898,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "14",
+      "turn": 14,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 42925,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 42925,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "15",
+      "turn": 15,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 42952,
+        "write": 34,
+        "write_1h": 34,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 42952,
+        "write": 34,
+        "write_1h": 34,
+        "write_5m": 0
+      },
+      "reply": "Unavailable.",
+      "turn": 16,
+      "kind": "tool"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 42986,
+        "write": 32,
+        "write_1h": 32,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 42986,
+        "write": 32,
+        "write_1h": 32,
+        "write_5m": 0
+      },
+      "reply": "17",
+      "turn": 17,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 43018,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 43018,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "18",
+      "turn": 18,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 43045,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 43045,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "19",
+      "turn": 19,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 43072,
+        "write": 34,
+        "write_1h": 34,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 43072,
+        "write": 34,
+        "write_1h": 34,
+        "write_5m": 0
+      },
+      "reply": "Unavailable.",
+      "turn": 20,
+      "kind": "tool"
+    }
+  ],
+  "failures": [
+    "B designer: first call read 20171, wanted at least 25200",
+    "C reviewer: first call read 20171, wanted at least 22000"
+  ],
+  "pass": false
+}

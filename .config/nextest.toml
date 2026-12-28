@@ -1,0 +1,13 @@
+[profile.ci]
+slow-timeout   = { period = "30s", terminate-after = 4 }
+fail-fast      = false
+failure-output = "immediate-final"
+
+# The two profiles partition the tests (docs/testing.md): the name of a test that must run outside the sandbox starts with `outside_`.
+[profile.inside]
+inherits       = "ci"
+default-filter = "not test(/(^|::)outside_/)"
+
+[profile.outside]
+inherits       = "ci"
+default-filter = "test(/(^|::)outside_/)"

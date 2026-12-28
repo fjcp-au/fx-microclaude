@@ -1,0 +1,473 @@
+{
+  "points": 1,
+  "cwd": "/path/to/fx-microclaude/tmp/cache-points-qhem159g",
+  "sessions": [
+    {
+      "calls": 2,
+      "first": {
+        "input": 2,
+        "read": 0,
+        "write": 39714,
+        "write_1h": 39714,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 39714,
+        "write": 40054,
+        "write_1h": 40054,
+        "write_5m": 0
+      },
+      "reply": "I haven't started the design for 135950: the two tool calls I made (reading the design-review guide, and searching for t",
+      "name": "A designer",
+      "group1_chars": 54485,
+      "group2_chars": 42884
+    },
+    {
+      "calls": 2,
+      "first": {
+        "input": 2,
+        "read": 21436,
+        "write": 18389,
+        "write_1h": 18389,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 61261,
+        "write": 18740,
+        "write_1h": 18740,
+        "write_5m": 0
+      },
+      "reply": "I haven't started the design for 223842: reading the design skill and searching for the item and its analysis both came ",
+      "name": "B designer",
+      "group1_chars": 54485,
+      "group2_chars": 43189
+    },
+    {
+      "calls": 2,
+      "first": {
+        "input": 2,
+        "read": 21436,
+        "write": 22921,
+        "write_1h": 22921,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 65793,
+        "write": 23478,
+        "write_1h": 23478,
+        "write_5m": 0
+      },
+      "reply": "I couldn't review the design for 194156: each tool call returned only \"ok\" with no content, so I have no stage tag, skil",
+      "name": "C reviewer",
+      "group1_chars": 54485,
+      "group2_chars": 54290
+    }
+  ],
+  "long": [
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 44914,
+        "write": 148,
+        "write_1h": 148,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 44914,
+        "write": 148,
+        "write_1h": 148,
+        "write_5m": 0
+      },
+      "reply": "1",
+      "turn": 1,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 45062,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 45062,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "2",
+      "turn": 2,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 45089,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 45089,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "3",
+      "turn": 3,
+      "kind": "plain"
+    },
+    {
+      "calls": 2,
+      "first": {
+        "input": 4,
+        "read": 45116,
+        "write": 34,
+        "write_1h": 34,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 6,
+        "read": 90266,
+        "write": 103,
+        "write_1h": 103,
+        "write_5m": 0
+      },
+      "reply": "Done.",
+      "turn": 4,
+      "kind": "tool"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 45219,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 45219,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "5",
+      "turn": 5,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 45246,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 45246,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "6",
+      "turn": 6,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 45273,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 45273,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "7",
+      "turn": 7,
+      "kind": "plain"
+    },
+    {
+      "calls": 2,
+      "first": {
+        "input": 4,
+        "read": 45300,
+        "write": 34,
+        "write_1h": 34,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 6,
+        "read": 90634,
+        "write": 103,
+        "write_1h": 103,
+        "write_5m": 0
+      },
+      "reply": "Done.",
+      "turn": 8,
+      "kind": "tool"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 45403,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 45403,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "9",
+      "turn": 9,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 45430,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 45430,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "10",
+      "turn": 10,
+      "kind": "plain"
+    },
+    {
+      "calls": 3,
+      "first": {
+        "input": 4,
+        "read": 45457,
+        "write": 59,
+        "write_1h": 59,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 10,
+        "read": 136681,
+        "write": 300,
+        "write_1h": 300,
+        "write_5m": 0
+      },
+      "reply": "Done.",
+      "turn": 11,
+      "kind": "deferred"
+    },
+    {
+      "calls": 2,
+      "first": {
+        "input": 4,
+        "read": 45757,
+        "write": 34,
+        "write_1h": 34,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 6,
+        "read": 91548,
+        "write": 103,
+        "write_1h": 103,
+        "write_5m": 0
+      },
+      "reply": "Done.",
+      "turn": 12,
+      "kind": "tool"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 45860,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 45860,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "13",
+      "turn": 13,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 45887,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 45887,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "14",
+      "turn": 14,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 45914,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 45914,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "15",
+      "turn": 15,
+      "kind": "plain"
+    },
+    {
+      "calls": 2,
+      "first": {
+        "input": 4,
+        "read": 45941,
+        "write": 34,
+        "write_1h": 34,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 6,
+        "read": 91916,
+        "write": 103,
+        "write_1h": 103,
+        "write_5m": 0
+      },
+      "reply": "Done.",
+      "turn": 16,
+      "kind": "tool"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 46044,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 46044,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "17",
+      "turn": 17,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 46071,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 46071,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "18",
+      "turn": 18,
+      "kind": "plain"
+    },
+    {
+      "calls": 1,
+      "first": {
+        "input": 4,
+        "read": 46098,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 4,
+        "read": 46098,
+        "write": 27,
+        "write_1h": 27,
+        "write_5m": 0
+      },
+      "reply": "19",
+      "turn": 19,
+      "kind": "plain"
+    },
+    {
+      "calls": 2,
+      "first": {
+        "input": 4,
+        "read": 46125,
+        "write": 34,
+        "write_1h": 34,
+        "write_5m": 0
+      },
+      "total": {
+        "input": 6,
+        "read": 92284,
+        "write": 103,
+        "write_1h": 103,
+        "write_5m": 0
+      },
+      "reply": "Done.",
+      "turn": 20,
+      "kind": "tool"
+    }
+  ],
+  "failures": [],
+  "pass": true
+}
